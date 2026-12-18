@@ -1,0 +1,8 @@
+size 10 6
+player 1 1
+wall 2 1
+wall 1 2
+wall 4 3
+factory 6 0 12
+enemy 5 2 30 10 50 10
+enemy 4 5 30 10 50 10
