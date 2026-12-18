@@ -1,0 +1,59 @@
+mode 1
+level 1
+size 11 7
+difficulty 0 0
+abilityused 0
+wall 4 1
+wall 1 5
+wall 2 5
+wall 6 5
+wall 10 5
+wall 5 6
+cellstatus 4 0 3
+cellstatus 5 0 2
+cellstatus 6 0 2
+cellstatus 8 0 2
+cellstatus 9 0 0
+cellstatus 10 0 1
+cellstatus 2 1 0
+cellstatus 3 1 3
+cellstatus 8 1 3
+cellstatus 0 2 3
+cellstatus 3 2 1
+cellstatus 5 2 2
+cellstatus 5 2 0
+cellstatus 6 2 2
+cellstatus 7 2 1
+cellstatus 10 2 2
+cellstatus 1 3 1
+cellstatus 5 3 1
+cellstatus 10 3 0
+cellstatus 0 4 0
+cellstatus 2 4 0
+cellstatus 7 4 1
+cellstatus 3 5 2
+cellstatus 4 5 1
+cellstatus 7 5 3
+cellstatus 1 6 2
+cellstatus 7 6 0
+cellstatus 8 6 2
+cellstatus 10 6 1
+cellstatus 10 6 3
+robot 0 1 9 4 30 30 10 50 50 0 10 1 3 0
+abilities 1
+2 0
+statuses 0
+robot 0 1 4 6 30 30 10 50 50 0 10 1 3 0
+abilities 1
+2 0
+statuses 0
+robot 0 1 5 0 30 30 10 50 50 0 10 1 3 0
+abilities 1
+2 0
+statuses 0
+robot 1 0 1 1 100 100 20 50 50 0 10 1 3 0
+abilities 1
+1 0
+statuses 0
+opencells 4 1
+end
